@@ -1,0 +1,4 @@
+1
+/data5/zhangye/MultiVeloVAE/MultiVelo_RE
+/data5/zhangye/MultiVeloVAE/MultiVelo_RE/../logs
+None
