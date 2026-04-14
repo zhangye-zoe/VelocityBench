@@ -1,0 +1,2 @@
+Dataset,T3_Spea,T3_Kend,T4_F1,T4_AUROC,n_T3,n_T4,T3_reference,T3_pred_time_key,T4_transition_source,T4_classes
+HSPC,0.41302449144353476,0.32728935136410303,0.5888862618479487,0.6703952170609954,17667,8758,ordinal(leiden),vae_time,uns:vae_velocity_norm_graph,"lymphoid_dc, myeloid, ery_platelet"
